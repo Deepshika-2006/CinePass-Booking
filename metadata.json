@@ -1,0 +1,6 @@
+{
+  "name": "CINEPASS",
+  "description": "A premium movie ticket and snack booking platform with seat selection, secure payment flow, and interactive booking management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
